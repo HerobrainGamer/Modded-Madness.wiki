@@ -6,4 +6,4 @@
 
 **Found an issue? Report it to us with an [Issues](https://github.com/HerobrainGamer/Modded-Madness/issues)**
 
-**The ModsList, Change-Logs, Server Setup Instructions are also located here.**
+**The ModsList, Change-Logs, Server Setup Instructions, Translations are also located here.**

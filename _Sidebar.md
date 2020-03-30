@@ -2,6 +2,7 @@
   * [Discord](https://discord.gg/S5dsXva)
   * [Patreon](https://www.patreon.com/HerobrainGamer)
   * [Issues](https://github.com/HerobrainGamer/Modded-Madness/issues)
+  * [Wiki](https://github.com/HerobrainGamer/Modded-Madness/wiki)
 * [Server Setup](https://github.com/HerobrainGamer/Modded-Madness/wiki/Server-Setup)
   * [Local](https://github.com/HerobrainGamer/Modded-Madness/wiki/Server-Setup#local-computer--server-you-have-direct-access-to)
     * [Phase 1](https://github.com/HerobrainGamer/Modded-Madness/wiki/Server-Setup#phase-1)

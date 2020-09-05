@@ -4,6 +4,14 @@ This is a list of all the changelogs that we have done
 ## Beta Change Logs
 This is specifically the Beta change logs
 
+### Beta 0.17
+
+Updated mods
+
+Attempted to fix some things
+
+Still trying to come up with good quests may need some help with them at this point
+
 ### Beta 0.16
 
 This project is still alive
